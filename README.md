@@ -1,4 +1,4 @@
-# 磁爸日历 · Ciba Calendar
+# 磁爸自媒体日历 · Ciba Calendar
 
 **把时间留给创作**
 
